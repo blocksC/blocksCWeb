@@ -203,3 +203,7 @@ a:active {
     background-color: #1a1a1a;
     color: #ffffff;
 }
+
+.newestupdate {
+    color: gray;
+}
