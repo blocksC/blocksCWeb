@@ -2,7 +2,7 @@
 unlike some other stuff like the engine, this is one of the things ill keep open source.
 kind of a archive of every version
 
-## stuff for google:
+## stuff for google: (and for you)
 BlocksC is a editor where you use shapes that you can move rotate and scale, it is very work in progress.
 these shapes are called parts.
 the engine currently supports:
