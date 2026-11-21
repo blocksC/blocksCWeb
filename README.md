@@ -25,3 +25,8 @@ blocksC game, roblox, build
 NOTE: blocksC might be the name but if i find a better one: ill get a better one.
 currently the name makes it so its really hard to find the game on stuff like google. 
 í hope this part helps.
+
+### run mode:
+runs simple physics and runs the "corescripts", these dont do anything
+but it lets people make simple luau stuff.
+I might add script instance into the workspace later.
