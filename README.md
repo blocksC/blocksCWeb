@@ -16,9 +16,9 @@ sphere
 wedge (like a ramp)
 cornerwedge (wedge but its in a corner)
 cylinder
-cone (TBA (not added yet as of V6))
+cone
 
-about V6: v6 is the current version of blocksC. 
+about V7: v7 is the current version of blocksC. 
 the website is at blocksc.jimhasaburger.com.
 blocksC game, roblox, build
 

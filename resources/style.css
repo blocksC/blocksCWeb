@@ -207,3 +207,8 @@ a:active {
 .newestupdate {
     color: gray;
 }
+#screenshot {
+  width: auto; 
+  height: 500px;
+  object-fit: cover;
+}
